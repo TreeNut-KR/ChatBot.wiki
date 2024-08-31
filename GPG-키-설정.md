@@ -94,3 +94,39 @@ git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
 ```sh
 git config --global commit.gpgSign true
 ```
+
+## 5. 커밋 서명 테스트
+
+```sh
+git commit -S -m "Your commit message"
+```
+
+## 6. 문제 해결
+
+### 6.1. GPG 에이전트 재시작
+
+```sh
+gpgconf --kill gpg-agent
+gpgconf --launch gpg-agent
+```
+
+### 6.2. 환경 변수 설정
+
+```sh
+$env:GPG_TTY=(Get-Host).UI.RawUI.WindowTitle
+```
+
+### 6.3. GPG 키 다시 가져오기
+
+```sh
+gpg --import "path/to/your/private/key"
+```
+
+### 6.4. 테스트 파일로 서명 확인
+
+```sh
+echo "test" > testfile.txt
+gpg --clearsign testfile.txt
+```
+
+이 문서를 참고하여 GPG 키를 생성하고 Git에 연동하여 안전하게 커밋을 서명할 수 있습니다.
