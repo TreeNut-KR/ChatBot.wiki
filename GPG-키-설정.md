@@ -82,15 +82,15 @@ ssb   rsa4096/6CDE688F2FE4DE82 2024-08-03 [E]
 
 - 계정의 프로필에 설정을 클릭.
 
-![alt text](image.png)
+![image](https://github.com/user-attachments/assets/ee226972-890b-480c-bfa5-4f6d94bb7980)
 
 - 설정창에서 SSH and GPG keys 클릭.
 
-![alt text](image.png)
+![image](https://github.com/user-attachments/assets/45e11f02-83fb-43a9-8026-089f7dc5a4ba)
 
 - 해당 페이지에서 New GPG key 클릭.
 
-![alt text](image-1.png)
+![image](https://github.com/user-attachments/assets/25040b8c-27fa-41b3-9800-5052b0234e8d)
 
 - 타이틀에는 원하는 이름 설정(현재 PC의 이름으로 설정하는게 보통)
 - Key에는 GPG 키를 만들때 사용한 이메일을 가지고 아래와 같은 명령어 사용(sjmbee04@gmail.com로 만들었기에 아래와 같이 명령어 설정함)
