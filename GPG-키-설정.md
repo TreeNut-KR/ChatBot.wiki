@@ -120,6 +120,17 @@ git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
 git config --global commit.gpgSign true
 ```
 
+### 4.5. VSCODE git 이메일 수정
+- 명령어 사용: VSCode의 터미널에서 다음 명령어를 입력하여 이메일을 변경할 수 있습니다.
+```bash
+git config --global user.email "sjmbee04@gmail.com"
+```
+이 명령어는 전역 설정으로, 모든 Git 저장소에서 해당 이메일을 사용하게 됩니다 5.
+
+- 저장소별 설정: 특정 저장소에서만 이메일을 변경하고 싶다면, 해당 저장소의 디렉토리로 이동한 후 다음 명령어를 사용합니다.
+```bash
+git config user.email "sjmbee04@gmail.com"
+```
 
 ## 5. 커밋 서명 테스트
 
