@@ -148,28 +148,28 @@ git config user.email "[본인의 이메일]"
 git commit -S -m "Your commit message"
 ```
 
-## 6. 문제 해결
+#문제 해결
 
-### 6.1. GPG 에이전트 재시작
+## 1. GPG 에이전트 재시작
 
 ```sh
 gpgconf --kill gpg-agent
 gpgconf --launch gpg-agent
 ```
 
-### 6.2. 환경 변수 설정
+## 2. 환경 변수 설정
 
 ```sh
 $env:GPG_TTY=(Get-Host).UI.RawUI.WindowTitle
 ```
 
-### 6.3. GPG 키 다시 가져오기
+## 3. GPG 키 다시 가져오기
 
 ```sh
 gpg --import "path/to/your/private/key"
 ```
 
-### 6.4. 테스트 파일로 서명 확인
+## 4. 테스트 파일로 서명 확인
 
 ```sh
 echo "test" > testfile.txt
