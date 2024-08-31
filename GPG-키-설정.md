@@ -77,23 +77,46 @@ ssb   rsa4096/6CDE688F2FE4DE82 2024-08-03 [E]
 
 ## 4. Git에 GPG 키 추가
 
-### 4.1. GPG 키 설정
+### 4.1. Github GPG 키 등록
+![image](https://github.com/user-attachments/assets/8aa276c8-658e-4429-ae58-c91370dd895d)
+
+- 계정의 프로필에 설정을 클릭.
+
+![alt text](image.png)
+
+- 설정창에서 SSH and GPG keys 클릭.
+
+![alt text](image.png)
+
+- 해당 페이지에서 New GPG key 클릭.
+
+![alt text](image-1.png)
+
+- 타이틀에는 원하는 이름 설정(현재 PC의 이름으로 설정하는게 보통)
+- Key에는 GPG 키를 만들때 사용한 이메일을 가지고 아래와 같은 명령어 사용(sjmbee04@gmail.com로 만들었기에 아래와 같이 명령어 설정함)
+```sh
+gpg --armor --export sjmbee04@gmail.com
+```
+그런 뒤 출력된 값을 -----BEGIN PGP PUBLIC KEY BLOCK-----부터 -----END PGP PUBLIC KEY BLOCK-----까지 모두 복사하여 Key 부분에 삽입 후 Add GPG key 버튼 누르면 완료 
+
+### 4.2. GPG 키 설정
 
 ```sh
 git config --global user.signingkey 77AAF6EF0DB97CB8
 ```
 
-### 4.2. GPG 프로그램 경로 설정
+### 4.3. GPG 프로그램 경로 설정
 
 ```sh
 git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
 ```
 
-### 4.3. 커밋 서명 활성화
+### 4.4. 커밋 서명 활성화
 
 ```sh
 git config --global commit.gpgSign true
 ```
+
 
 ## 5. 커밋 서명 테스트
 
