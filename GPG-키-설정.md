@@ -8,7 +8,6 @@ GPG(GNU Privacy Guard)가 설치되어 있지 않다면 [GPG 다운로드 링크
 
 ![image](https://github.com/user-attachments/assets/80bfc761-1159-480e-bd05-4b7f693a3b48)
 
-
 ## 2. GPG 키 생성
 
 ### 2.1. GPG 키 생성 명령어 실행
@@ -55,12 +54,11 @@ RSA 키의 길이는 1024비트에서 4096비트 사이일 수 있습니다.
 ### 2.5. 사용자 ID 설정
 
 ```plaintext
-실명: CutTheWire
-메일 주소: sjmbee04@gmail.com
+실명: [본인의 이름]
+메일 주소: [본인의 이메일]
 주석:
 이 USER-ID를 선택했습니다.
- "CutTheWire <sjmbee04@gmail.com>"
-
+ "[본인의 이름] <[본인의 이메일]>"
 (N)ame, (C)omment, (E)mail 또는 (O)kay/(Q)uit? o
 ```
 
@@ -72,10 +70,10 @@ gpg --list-secret-keys --keyid-format LONG
 
 출력 예시:
 ```plaintext
-sec   rsa4096/77AAF6EF0DB97CB8 2024-08-03 [SC]
-      690496BF5EC2D0F990D0F26977AAF6EF0DB97CB8
-uid                 [ultimate] CutTheWire <sjmbee04@gmail.com>
-ssb   rsa4096/6CDE688F2FE4DE82 2024-08-03 [E]
+sec   rsa4096/[키 ID] [날짜] [SC]
+      [키 해시]
+uid                 [ultimate] [본인의 이름] <[본인의 이메일]>
+ssb   rsa4096/[서브 키 ID] [날짜] [E]
 ```
 
 ## 4. Git에 GPG 키 추가
@@ -95,23 +93,23 @@ ssb   rsa4096/6CDE688F2FE4DE82 2024-08-03 [E]
 
 ![image](https://github.com/user-attachments/assets/25040b8c-27fa-41b3-9800-5052b0234e8d)
 
-- 타이틀에는 원하는 이름 설정(현재 PC의 이름으로 설정하는게 보통)
-- Key에는 GPG 키를 만들때 사용한 이메일을 가지고 아래와 같은 명령어 사용(sjmbee04@gmail.com로 만들었기에 아래와 같이 명령어 설정함)
+- 타이틀에는 원하는 이름 설정(현재 PC의 이름으로 설정하는 것이 일반적입니다).
+- Key에는 GPG 키를 만들 때 사용한 이메일을 가지고 아래와 같은 명령어 사용:
 ```sh
-gpg --armor --export sjmbee04@gmail.com
+gpg --armor --export [본인의 이메일]
 ```
-그런 뒤 출력된 값을 -----BEGIN PGP PUBLIC KEY BLOCK-----부터 -----END PGP PUBLIC KEY BLOCK-----까지 모두 복사하여 Key 부분에 삽입 후 Add GPG key 버튼 누르면 완료 
+그런 뒤 출력된 값을 -----BEGIN PGP PUBLIC KEY BLOCK-----부터 -----END PGP PUBLIC KEY BLOCK-----까지 모두 복사하여 Key 부분에 삽입 후 Add GPG key 버튼을 누르면 완료됩니다.
 
 ### 4.2. GPG 키 설정
 
 ```sh
-git config --global user.signingkey 77AAF6EF0DB97CB8
+git config --global user.signingkey [키 ID]
 ```
 
 ### 4.3. GPG 프로그램 경로 설정
 
 ```sh
-git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
+git config --global gpg.program "[GPG 설치 경로]"
 ```
 
 ### 4.4. 커밋 서명 활성화
@@ -123,13 +121,13 @@ git config --global commit.gpgSign true
 ### 4.5. VSCODE git 이메일 수정
 - 명령어 사용: VSCode의 터미널에서 다음 명령어를 입력하여 이메일을 변경할 수 있습니다.
 ```bash
-git config --global user.email "sjmbee04@gmail.com"
+git config --global user.email "[본인의 이메일]"
 ```
-이 명령어는 전역 설정으로, 모든 Git 저장소에서 해당 이메일을 사용하게 됩니다 5.
+이 명령어는 전역 설정으로, 모든 Git 저장소에서 해당 이메일을 사용하게 됩니다.
 
 - 저장소별 설정: 특정 저장소에서만 이메일을 변경하고 싶다면, 해당 저장소의 디렉토리로 이동한 후 다음 명령어를 사용합니다.
 ```bash
-git config user.email "sjmbee04@gmail.com"
+git config user.email "[본인의 이메일]"
 ```
 
 ## 5. 커밋 서명 테스트
