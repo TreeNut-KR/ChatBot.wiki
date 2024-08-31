@@ -98,7 +98,7 @@ ssb   rsa4096/[서브 키 ID] [날짜] [E]
 ```sh
 gpg --armor --export [본인의 이메일]
 ```
-그런 뒤 출력된 값을 -----BEGIN PGP PUBLIC KEY BLOCK-----부터 -----END PGP PUBLIC KEY BLOCK-----까지 모두 복사하여 Key 부분에 삽입 후 Add GPG key 버튼을 누르면 완료됩니다.
+그런 뒤 출력된 값을 `-----BEGIN PGP PUBLIC KEY BLOCK-----부터 -----END PGP PUBLIC KEY BLOCK-----까지 포함한` 모두 복사하여 Key 부분에 삽입 후 Add GPG key 버튼을 누르면 완료됩니다.
 ```sh
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 SAJJIDFQ12JMIKDN1IN218UI
@@ -108,6 +108,7 @@ SAJJIDFQ12JMIKDN1IN218UI
 1H2J8HE8120EKOK0OK
 -----END PGP PUBLIC KEY BLOCK-----
 ```
+
 ### 4.2. GPG 키 설정
 
 ```sh
