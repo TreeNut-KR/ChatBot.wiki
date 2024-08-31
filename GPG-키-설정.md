@@ -4,7 +4,7 @@
 
 ## 1. GPG 설치
 
-GPG(GNU Privacy Guard)가 설치되어 있지 않다면 [GPG 공식 사이트](https://gnupg.org/download/)에서 설치합니다.
+GPG(GNU Privacy Guard)가 설치되어 있지 않다면 [GPG 다운로드 링크](https://gpg4win.org/download.html)에서 설치합니다.
 
 ## 2. GPG 키 생성
 
