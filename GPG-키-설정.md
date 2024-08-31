@@ -1,0 +1,96 @@
+# GPG 키 생성 및 Git 연동 가이드
+
+이 문서는 GPG 키를 생성하고 Git과 연동하는 과정을 단계별로 안내합니다.
+
+## 1. GPG 설치
+
+GPG(GNU Privacy Guard)가 설치되어 있지 않다면 [GPG 공식 사이트](https://gnupg.org/download/)에서 설치합니다.
+
+## 2. GPG 키 생성
+
+### 2.1. GPG 키 생성 명령어 실행
+
+```sh
+gpg --full-generate-key
+```
+
+### 2.2. 키 종류 선택
+
+```plaintext
+원하는 키 종류를 선택하십시오.
+ (1) RSA 및 RSA
+ (2) DSA와 엘가말
+ (3) DSA(부호만)
+ (4) RSA(부호만)
+ (9) ECC(서명 및 암호화) *기본값*
+ (10) ECC(부호만)
+ (14) 카드의 기존 키
+당신의 선택은? 1
+```
+
+### 2.3. 키 크기 설정
+
+```plaintext
+RSA 키의 길이는 1024비트에서 4096비트 사이일 수 있습니다.
+어떤 키 크기를 원하십니까? (3072) 4096
+```
+
+### 2.4. 키 유효 기간 설정
+
+```plaintext
+키가 얼마나 오래 유효해야 하는지 지정하십시오.
+ 0 = 키가 만료되지 않음
+ <n> = 키가 n일 후에 만료됨
+ <N>W = 키가 n주 후에 만료됨
+ <N>M = 키가 n개월 후에 만료됨
+ <n>y = 키가 n년 후에 만료됨
+키는 유효합니까? (0) 0
+키가 전혀 만료되지 않음
+맞습니까? (y/N) y
+```
+
+### 2.5. 사용자 ID 설정
+
+```plaintext
+실명: CutTheWire
+메일 주소: sjmbee04@gmail.com
+주석:
+이 USER-ID를 선택했습니다.
+ "CutTheWire <sjmbee04@gmail.com>"
+
+(N)ame, (C)omment, (E)mail 또는 (O)kay/(Q)uit? o
+```
+
+## 3. GPG 키 확인
+
+```sh
+gpg --list-secret-keys --keyid-format LONG
+```
+
+출력 예시:
+```plaintext
+sec   rsa4096/77AAF6EF0DB97CB8 2024-08-03 [SC]
+      690496BF5EC2D0F990D0F26977AAF6EF0DB97CB8
+uid                 [ultimate] CutTheWire <sjmbee04@gmail.com>
+ssb   rsa4096/6CDE688F2FE4DE82 2024-08-03 [E]
+```
+
+## 4. Git에 GPG 키 추가
+
+### 4.1. GPG 키 설정
+
+```sh
+git config --global user.signingkey 77AAF6EF0DB97CB8
+```
+
+### 4.2. GPG 프로그램 경로 설정
+
+```sh
+git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
+```
+
+### 4.3. 커밋 서명 활성화
+
+```sh
+git config --global commit.gpgSign true
+```
