@@ -148,7 +148,7 @@ git config user.email "[본인의 이메일]"
 git commit -S -m "Your commit message"
 ```
 
-#문제 해결
+# 문제 해결
 
 ## 1. GPG 에이전트 재시작
 
