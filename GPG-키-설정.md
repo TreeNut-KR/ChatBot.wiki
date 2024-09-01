@@ -121,7 +121,7 @@ git config --global user.signingkey [키 ID]
 ### 4.3. GPG 프로그램 경로 설정
 
 ```sh
-git config --global gpg.program "[GPG 설치 경로]"
+git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
 ```
 
 ### 4.4. 커밋 서명 활성화
