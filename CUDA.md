@@ -18,6 +18,10 @@
 - Version : 3.11.x
 - Download : [Python 3.11.4 - June 6, 2023](https://www.python.org/ftp/python/3.11.4/python-3.11.4-amd64.exe)
 
+
+## Visual C++ 재배포 가능 패키지 설치
+- Download : [ Visual C++ Downloads](https://download.visualstudio.microsoft.com/download/pr/1754ea58-11a6-44ab-a262-696e194ce543/3642E3F95D50CC193E4B5A0B0FFBF7FE2C08801517758B4C8AEB7105A091208A/VC_redist.x64.exe)
+
 ## PyTorch
 
 - Run this Commandpip
