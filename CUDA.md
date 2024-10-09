@@ -12,7 +12,6 @@
     ```
     C:\tools\cuda\
     ```
-
 ## Python
 
 - Version : 3.11.x
