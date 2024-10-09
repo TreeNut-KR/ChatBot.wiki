@@ -12,6 +12,7 @@
     ```
     C:\tools\cuda\
     ```
+
 ## Python
 
 - Version : 3.11.x
@@ -19,7 +20,12 @@
 
 
 ## Visual C++ 재배포 가능 패키지 설치
-- Download : [ Visual C++ Downloads](https://download.visualstudio.microsoft.com/download/pr/1754ea58-11a6-44ab-a262-696e194ce543/3642E3F95D50CC193E4B5A0B0FFBF7FE2C08801517758B4C8AEB7105A091208A/VC_redist.x64.exe)
+- Download : [ Latest Microsoft Visual C++ Downloads](https://download.visualstudio.microsoft.com/download/pr/1754ea58-11a6-44ab-a262-696e194ce543/3642E3F95D50CC193E4B5A0B0FFBF7FE2C08801517758B4C8AEB7105A091208A/VC_redist.x64.exe)
+- Download : [ Visual Studio 2013 (VC++ 12.0) Downloads](https://download.visualstudio.microsoft.com/download/pr/10912041/cee5d6bca2ddbcd039da727bf4acb48a/vcredist_x64.exe)
+- Download : [ Visual Studio 2012 (VC++ 11.0) Downloads](https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x64.exe)
+- Download : [ Visual Studio 2010 (VC++ 10.0) Downloads](https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x64.exe)
+- Download : [ Visual Studio 2008 (VC++ 9.0) Downloads](https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x64.exe)
+- Download : [ Visual Studio 2005 (VC++ 8.0) Downloads](https://download.microsoft.com/download/8/B/4/8B42259F-5D70-43F4-AC2E-4B208FD8D66A/vcredist_x64.EXE)
 
 ## PyTorch
 
