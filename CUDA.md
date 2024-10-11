@@ -47,10 +47,10 @@
 
 | Set | | Path |
 | --- | --- | --- |
-|SET PATH |=|C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\bin;%PATH%|
-|SET PATH |=|C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\extras\CUPTI\lib64;%PATH%|
-|SET PATH |=|C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\include;%PATH%|
-|SET PATH |=|C:\tools\cuda\bin;%PATH%|
+|SET PATH |=|C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\bin|
+|SET PATH |=|C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\extras\CUPTI\lib64|
+|SET PATH |=|C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v11.8\include|
+|SET PATH |=|C:\tools\cuda\bin|
 
 아래는 WSL2를 설정하고 Microsoft Store에서 Ubuntu 22,04 LTS를 설치하여 GUI 환경을 구성하고 원격 데스크탑을 통해 연결하는 방법을 마크다운 형식으로 정리한 내용입니다.
 
