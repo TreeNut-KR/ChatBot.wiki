@@ -62,23 +62,9 @@ RSA 키의 길이는 1024비트에서 4096비트 사이일 수 있습니다.
 (N)ame, (C)omment, (E)mail 또는 (O)kay/(Q)uit? o
 ```
 
-## 3. GPG 키 확인
+## 3. Git에 GPG 키 추가
 
-```sh
-gpg --list-secret-keys --keyid-format LONG
-```
-
-출력 예시:
-```plaintext
-sec   rsa4096/[키 ID] [날짜] [SC]
-      [키 해시]
-uid                 [ultimate] [본인의 이름] <[본인의 이메일]>
-ssb   rsa4096/[서브 키 ID] [날짜] [E]
-```
-
-## 4. Git에 GPG 키 추가
-
-### 4.1. Github GPG 키 등록
+### 3.1. Github GPG 키 등록
 ![image](https://github.com/user-attachments/assets/8aa276c8-658e-4429-ae58-c91370dd895d)
 
 - 계정의 프로필에 설정을 클릭.
@@ -112,25 +98,36 @@ SAJJIDFQ12JMIKDN1IN218UI
 ```
 - 무조건 -----BEGIN PGP PUBLIC KEY BLOCK-----와 -----END PGP PUBLIC KEY BLOCK-----를 포함한 모든 값을 추가
 
-### 4.2. GPG 키 설정
+### 3.2. GPG 키 설정
+```sh
+gpg --list-secret-keys --keyid-format LONG
+```
+
+출력 예시:
+```plaintext
+sec   rsa4096/[키 ID] [날짜] [SC]
+      [키 해시]
+uid                 [ultimate] [본인의 이름] <[본인의 이메일]>
+ssb   rsa4096/[서브 키 ID] [날짜] [E]
+```
 
 ```sh
 git config --global user.signingkey [키 ID]
 ```
 
-### 4.3. GPG 프로그램 경로 설정
+### 3.3. GPG 프로그램 경로 설정
 
 ```sh
 git config --global gpg.program "C:\Program Files (x86)\GnuPG\bin\gpg.exe"
 ```
 
-### 4.4. 커밋 서명 활성화
+### 3.4. 커밋 서명 활성화
 
 ```sh
 git config --global commit.gpgSign true
 ```
 
-### 4.5. VSCODE git 이메일 수정
+### 3.5. VSCODE git 이메일 수정
 - 명령어 사용: VSCode의 터미널에서 다음 명령어를 입력하여 이메일을 변경할 수 있습니다.
 ```bash
 git config --global user.email "[본인의 이메일]"
@@ -142,7 +139,7 @@ git config --global user.email "[본인의 이메일]"
 git config user.email "[본인의 이메일]"
 ```
 
-## 5. 커밋 서명 테스트
+## 4. 커밋 서명 테스트
 
 ```sh
 git commit -S -m "Your commit message"
