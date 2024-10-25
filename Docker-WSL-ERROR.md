@@ -1,4 +1,4 @@
-## WSL 오류 해결 방법: `REGDB_E_CLASSNOTREG` 및 `Exit Code 0xffffffff` 에러 해결
+## [*] WSL 오류 해결 방법: `REGDB_E_CLASSNOTREG` 및 `Exit Code 0xffffffff` 에러 해결
 
 이 문서는 `wsl --install` 명령어 실행 시 발생하는 "클래스가 등록되지 않았습니다" 오류 및 오류 코드 `Wsl/CallMsi/Install/REGDB_E_CLASSNOTREG`와 `exit code: 4294967295 (0xffffffff)` 오류를 해결하기 위한 방법을 안내합니다. 특히 WSL 업데이트 시 발생하는 오류 메시지인 `wsl update failed: exit code: 4294967295`를 해결하는 방법을 포함하고 있습니다.
 
@@ -63,8 +63,6 @@ Windows가 최신 상태로 업데이트되지 않았다면 WSL 설치가 실패
 1. **설정** > **Windows 업데이트**로 이동합니다.
 2. 사용 가능한 업데이트가 있으면 설치하고, **컴퓨터를 재부팅**합니다.
 
----
-
 ## WSL2 수동 설치 및 문제 해결
 
 위의 선행 단계들을 시도한 후에도 여전히 문제가 발생한다면, 아래의 방법을 통해 WSL2를 수동으로 설치하고 문제를 해결할 수 있습니다.
@@ -104,14 +102,11 @@ wsl --list --verbose
 
 Docker Desktop 또는 WSL 기반 애플리케이션을 실행하여 WSL이 정상적으로 작동하는지 확인합니다. 문제가 해결되지 않았다면 Docker의 WSL 통합 설정을 확인하거나, 추가적인 Windows 기능을 활성화할 필요가 있을 수 있습니다.
 
----
-
 위 단계를 통해 대부분의 WSL 오류는 해결될 수 있으며, 특히 `exit code: 4294967295` 및 `REGDB_E_CLASSNOTREG` 관련 문제를 해결하는 데 도움이 될 것입니다.
 
-------
-------
+---
 
-## Docker Desktop - Virtual Machine Platform not enabled
+## [*] Docker Desktop - Virtual Machine Platform not enabled
 
 Virtual Machine Platform is not enabled. Enable it using the following PowerShell script (in an administrative PowerShell) and then restart your computer before using Docker Desktop:
 
