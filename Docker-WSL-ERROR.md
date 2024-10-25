@@ -107,3 +107,33 @@ Docker Desktop 또는 WSL 기반 애플리케이션을 실행하여 WSL이 정�
 ---
 
 위 단계를 통해 대부분의 WSL 오류는 해결될 수 있으며, 특히 `exit code: 4294967295` 및 `REGDB_E_CLASSNOTREG` 관련 문제를 해결하는 데 도움이 될 것입니다.
+
+------
+------
+
+## Docker Desktop - Virtual Machine Platform not enabled
+
+Virtual Machine Platform is not enabled. Enable it using the following PowerShell script (in an administrative PowerShell) and then restart your computer before using Docker Desktop:
+
+Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform
+```
+Virtual Machine Platform not enabled
+```
+
+Docker Desktop에서 "Virtual Machine Platform not enabled" 메시지를 해결하기 위해 다음 단계를 따라 해보세요:
+
+1. **PowerShell을 관리자 권한으로 열기**:
+   - 시작 메뉴를 오른쪽 클릭하고 "Windows PowerShell (관리자)" 또는 "Windows Terminal (관리자)"를 선택합니다.
+
+2. **명령어 실행**:
+   - PowerShell 창에서 다음 명령어를 입력하고 Enter 키를 누릅니다:
+
+     ```powershell
+     Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform
+     ```
+
+3. **컴퓨터 재시작**:
+   - 명령어가 성공적으로 완료되면, 변경 사항을 적용하기 위해 컴퓨터를 재 시작합니다.
+
+4. **Docker Desktop 확인**:
+   - 컴퓨터가 재 시작된 후 Docker Desktop를 다시 열어 문제가 해결되었는지 확인합니다.
