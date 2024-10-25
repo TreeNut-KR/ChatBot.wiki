@@ -109,12 +109,6 @@ Docker Desktop 또는 WSL 기반 애플리케이션을 실행하여 WSL이 정�
 
 ## Docker Desktop - Virtual Machine Platform not enabled
 
-Virtual Machine Platform is not enabled. Enable it using the following PowerShell script (in an administrative PowerShell) and then restart your computer before using Docker Desktop:
-
-```powershell
-Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform
-```
-
 Docker Desktop에서 "Virtual Machine Platform not enabled" 메시지를 해결하기 위해 다음 단계를 따라 해보세요:
 
 1. **PowerShell을 관리자 권한으로 열기**:
