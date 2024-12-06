@@ -72,7 +72,7 @@ Windows가 최신 상태로 업데이트되지 않았다면 WSL 설치가 실패
 
 아래 링크를 통해 WSL2 설치 파일을 수동으로 다운로드합니다.
 
-[WSL 2.2.4.0 설치 패키지 다운로드](https://objects.githubusercontent.com/github-production-release-asset-2e65be/55626935/d25d863b-7f75-4bba-a1ca-5f0f0b482438?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=releaseassetproduction%2F20241012%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20241012T195000Z&X-Amz-Expires=300&X-Amz-Signature=1723be8e13d5619cfa3941e7a41c5489bee895d6f8993dae00e885bc17fe09c0&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3Dwsl.2.2.4.0.x64.msi&response-content-type=application%2Foctet-stream)
+[WSL 2.3.26.0 설치 패키지 다운로드](https://objects.githubusercontent.com/github-production-release-asset-2e65be/55626935/f7e1777c-3182-4616-bbba-3771e6c91aa7?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=releaseassetproduction%2F20241206%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20241206T152750Z&X-Amz-Expires=300&X-Amz-Signature=97894dfb873abcc843337ad8cfce4d1cc3d5fcc3668f1576322033b63b2df7fb&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%3Dwsl.2.3.26.0.x64.msi&response-content-type=application%2Foctet-stream)
 
 #### 2. WSL 설치 패키지 실행
 
