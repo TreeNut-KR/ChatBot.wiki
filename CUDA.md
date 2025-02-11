@@ -1,8 +1,11 @@
 # APT 설치 및 버전
-## CUDA
+## CUDA Toolkit
 
 - Version : 11.8
 - Download : [CUDA Toolkit 11.8 Downloads](https://developer.download.nvidia.com/compute/cuda/11.8.0/network_installers/cuda_11.8.0_windows_network.exe)
+
+- Version : 12.8
+- Download : [CUDA Toolkit 12.8 Downloads](https://developer.download.nvidia.com/compute/cuda/12.8.0/network_installers/cuda_12.8.0_windows_network.exe)
 
 ## cuDNN
 
