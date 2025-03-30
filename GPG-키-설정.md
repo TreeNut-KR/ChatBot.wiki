@@ -3,10 +3,17 @@
 이 문서는 GPG 키를 생성하고 Git과 연동하는 과정을 단계별로 안내합니다.
 
 ## 1. GPG 설치
-
+### 1.1 Windows OS
 GPG(GNU Privacy Guard)가 설치되어 있지 않다면 [GPG 다운로드 링크](https://gpg4win.org/thanks-for-download.html)에서 설치합니다.
 
 ![image](https://github.com/user-attachments/assets/80bfc761-1159-480e-bd05-4b7f693a3b48)
+
+### 1.2 Ubuntu OS(x64)
+터미널에 아래와 같은 명령어 입렵
+```sh
+sudo apt update
+sudo apt install gnupg -y
+```
 
 ## 2. GPG 키 생성
 
