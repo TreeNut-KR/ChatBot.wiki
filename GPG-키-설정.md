@@ -13,6 +13,7 @@ GPG(GNU Privacy Guard)가 설치되어 있지 않다면 [GPG 다운로드 링크
 ```sh
 sudo apt update
 sudo apt install gnupg -y
+sudo apt install kleopatra -y
 ```
 
 ## 2. GPG 키 생성
