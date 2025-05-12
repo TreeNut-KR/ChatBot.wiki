@@ -26,7 +26,7 @@ ChatBot/
 
 ---
 
-### 2.2. docker-compose.yml 설정
+### 2.2. `docker-compose.yml` 설정
 
 - **flyway** 서비스가 별도로 존재하며,  
   MySQL 컨테이너가 정상 기동(healthcheck)된 후 마이그레이션을 수행한다.
@@ -55,7 +55,7 @@ flyway:
 
 ### 2.3. 환경 변수 관리
 
-- ./ 경로의 .env 파일에서 DB 접속 정보와 관리자 계정 정보를 관리한다.
+- `./` 경로의 `.env` 파일에서 DB 접속 정보와 관리자 계정 정보를 관리한다.
 
 ```env
 MYSQL_DATABASE=직접 입력
@@ -103,7 +103,7 @@ MYSQL_ROOT_PASSWORD=직접 입력
 
 ---
 
-## 3. 주요 적용 예시 (V1.1.1__init.sql)
+## 3. 주요 적용 예시 (`V1.1.1__init.sql`)
 
 ### 3.1. userid 컬럼 타입 및 NOT NULL 일괄 적용
 
