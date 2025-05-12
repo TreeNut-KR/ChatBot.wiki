@@ -67,8 +67,11 @@ MYSQL_ROOT_PASSWORD=직접 입력
 
 ### 2.4. 마이그레이션 파일 작성 규칙
 
-- 파일명은 `V{버전}__{설명}.sql` 형식으로 작성한다.
-  - 예: `V1.1.0__init.sql`, `V1.1.1__userid_column_type.sql`
+- 파일명은 `V{버전}__{설명}.sql`형식으로 작성한다.
+  - 예: `V1.1.0__init.sql`, `V1.1.1__userid_column_type.sql` {설명}부분을 작성하기 어렵거나 길면 init으로 해도 문제 없이 동작한다. 허나 init으로 작성한 경우, 코드 내부에 주석은 제대로 구성해야 한다.
+
+    ![image](https://github.com/user-attachments/assets/af3ad6e5-da3d-4717-8c92-f1c2baf9dd39)
+
 - **이미 적용된 파일은 절대 수정하지 않고, 변경사항이 생기면 새 버전 파일을 추가**한다.
 - Flyway는 `flyway_schema_history` 테이블을 통해 적용 이력을 관리하며,  
   아직 적용되지 않은 파일만 자동으로 순서대로 실행한다.
@@ -92,9 +95,9 @@ MYSQL_ROOT_PASSWORD=직접 입력
 
 ---
 
-### 2.7. 신규 개발자/서버 환경 적용
+### 2.7. 신규 서버 환경 적용
 
-- 신규 개발자는 코드를 내려받고 `docker-compose up`만 실행하면,
+- 신규 환경에서 코드를 내려받고 `docker-compose up`만 실행하면,
 - Flyway가 아직 적용되지 않은 모든 마이그레이션을 자동으로 순서대로 실행하여  
   **DB 구조를 최신 상태로 맞춘다**.
 
