@@ -155,8 +155,24 @@ A. Flyway가 아직 적용되지 않은 모든 파일을 자동으로 순서대�
 **Q. 마이그레이션 실패 시 롤백은 어떻게 하나요?**  
 A. flyway_schema_history에서 해당 버전을 삭제하고,  
    DB에서 생성된 객체도 직접 삭제 후 다시 migrate를 실행합니다.
-   ![image](https://github.com/user-attachments/assets/1d6394a5-1d68-4d0a-b1cb-e3653e00d92b)
 
+```bash
+# 마이그레이션 실패로 인한 flyway_schema_history의 테이블 조회
+# 문제가 되는 버전(예시 V1.1.1)이 적용이 되었는지 확인
+SELECT * FROM flyway_schema_history;
+```
+
+| installed\_rank | version | description             | type     | script                  | checksum   | installed\_by | installed\_on       | execution\_time | success |
+| --------------- | ------- | ----------------------- | -------- | ----------------------- | ---------- | ------------- | ------------------- | --------------- | ------- |
+| 1               | 1       | `<< Flyway Baseline >>` | BASELINE | `<< Flyway Baseline >>` | NULL       | root          | 2025-05-12 18:20:42 | 0               | 1       |
+| 2               | 1.1.0   | init                    | SQL      | V1.1.0\_\_init.sql      | -714523800 | root          | 2025-05-12 18:40:24 | 84              | 1       |
+| 3               | 1.1.1   | init                    | SQL      | V1.1.1\_\_init.sql      | 1456308614 | root          | 2025-05-12 19:20:01 | 441             | 1       |
+
+```bash
+# 문제가 있는 버전(예시 V1.1.1)에 해당하는 마이그레이션 기록이 존재 시, 삭제 
+DELETE FROM flyway_schema_history WHERE version = '1.1.1';
+# 만약 적용한 마이그레이션 기록이 없다면 삭제 없이, 작성한 .sql파일을 수정 후 도커 재빌드
+```
 
 **Q. 기존 DB와 마이그레이션 파일이 다르면?**  
 A. 반드시 DB 구조와 마이그레이션 파일이 일치하도록 맞춘 후 baseline 처리하세요.
