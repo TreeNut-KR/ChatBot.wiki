@@ -142,7 +142,7 @@ ALTER TABLE officeroom
 - 마이그레이션 파일 작성 시,  
   외래키 제약조건 등으로 인해 컬럼 변경이 막힐 수 있으니  
   반드시 FK를 잠시 삭제 후 다시 추가하는 절차를 따른다.
-- Flyway Community Edition 9.22.x 이상은 MySQL 5.7을 지원하지 않으므로  
+- Flyway Community Edition Flyway 8.0.0-beta1 이상은 MySQL 5.7을 지원하지 않으므로  
   7.15.0 버전을 사용한다. [참고](https://stackoverflow.com/questions/70438180/what-is-the-last-version-of-flyway-community-edition-that-supported-mysql-5-7)
 
 ---
