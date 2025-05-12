@@ -58,9 +58,9 @@ flyway:
 - .env 파일에서 DB 접속 정보와 관리자 계정 정보를 관리한다.
 
 ```env
-MYSQL_DATABASE=chatbot
-MYSQL_ROOT_USER=root
-MYSQL_ROOT_PASSWORD=1234
+MYSQL_DATABASE=(직접 입력)
+MYSQL_ROOT_USER=(직접 입력)
+MYSQL_ROOT_PASSWORD=(직접 입력)
 ```
 
 ---
